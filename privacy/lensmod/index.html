@@ -39,8 +39,12 @@
   <h2>1. 적용 범위</h2>
   <p>이 방침은 꼰닭 스튜디오(ggondark studio)가 배포하는 Android 앱 Lensmod(com.ggondark.lensmod, 이하 "앱")에 적용됩니다. 여기에 적지 않은 사항은 <a href="../">스튜디오 개인정보처리방침</a>을 따릅니다.</p>
 
-  <h2>2. 수집하거나 전송하는 개인정보</h2>
-  <p>앱은 개인정보를 수집하지 않으며 스튜디오나 제3자의 서버로 전송하지 않습니다. 회원가입, 로그인, 광고, 방문 분석, 결제 기능이 없습니다.</p>
+  <h2>2. 수집하거나 전송하는 정보</h2>
+  <p>스튜디오는 회원가입, 로그인, 방문 분석 기능을 두지 않으며 개인정보를 스튜디오 서버로 받지 않습니다. 다만 아래 두 기능은 Google이 정보를 처리합니다.</p>
+  <ul>
+    <li><strong>보상형 광고 (Google AdMob)</strong>: 이용자가 잠긴 화풍을 잠시 쓰거나 워터마크 없이 저장하려고 직접 "광고 보기"를 누를 때만 광고를 불러와 보여 줍니다. 앱을 켤 때나 촬영 중에는 광고를 띄우지 않으며 배너, 전면 광고는 없습니다. 광고를 불러올 때 Google AdMob SDK가 광고 ID, IP 주소, 기기와 앱 정보, 광고 노출과 클릭 기록을 수집해 광고 제공, 측정, 부정 사용 방지에 씁니다.</li>
+    <li><strong>Premium 구매 (Google Play 결제)</strong>: 결제는 Google Play가 처리하며 카드 등 결제 정보는 스튜디오가 받지 않습니다. 앱은 구매 상태(상품 ID, 구매 토큰, 결제 완료 여부)만 Google Play에서 받아 Premium을 켜고, 앱을 켤 때마다 Google Play에 다시 확인합니다.</li>
+  </ul>
 
   <h2>3. 권한과 사용 방식</h2>
   <ul>
@@ -51,23 +55,35 @@
   <ul>
     <li>장면의 깊이 추정과 얼굴 찾기는 앱에 들어 있는 모델로 기기 안에서 계산합니다. 얼굴 정보는 화풍을 입힐 때 얼굴을 자연스럽게 지키는 데만 쓰고 저장하거나 전송하지 않습니다.</li>
     <li>이용자가 갤러리에서 불러온 사진도 기기 안에서만 처리합니다.</li>
-    <li>고른 화풍, 조절 값 같은 앱 설정은 기기 안의 앱 저장소에만 저장되고, 앱을 삭제하면 함께 지워집니다.</li>
+    <li>고른 화풍, 조절 값 같은 앱 설정과 광고로 연 화풍의 남은 시간, 오늘 본 광고 수, Premium 구매 상태는 기기 안의 앱 저장소에만 저장되고, 앱을 삭제하면 함께 지워집니다.</li>
     <li>공유 버튼을 누르면 Android 공유 화면으로 결과 파일을 넘깁니다. 이후 처리는 이용자가 고른 앱의 방침을 따릅니다.</li>
   </ul>
 
   <h2>4. 제3자 제공과 위탁</h2>
-  <p>앱은 개인정보를 제3자에게 제공하거나 처리를 위탁하지 않습니다. 앱 설치와 업데이트 과정에서 Google Play가 처리하는 정보는 Google의 개인정보처리방침을 따릅니다.</p>
+  <p>스튜디오는 개인정보를 직접 제3자에게 제공하지 않습니다. 앱에 들어 있는 아래 Google 서비스가 2번의 정보를 처리하며, 그 처리는 Google의 방침을 따릅니다.</p>
+  <ul>
+    <li>Google AdMob (광고): <a href="https://policies.google.com/privacy" rel="noopener">Google 개인정보처리방침</a>, <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">Google 파트너 사이트와 앱의 정보 사용 방식</a></li>
+    <li>Google Play 결제 (Premium 구매): <a href="https://policies.google.com/privacy" rel="noopener">Google 개인정보처리방침</a>, <a href="https://play.google.com/about/play-terms/" rel="noopener">Google Play 서비스 약관</a></li>
+  </ul>
 
-  <h2>5. 아동의 개인정보</h2>
-  <p>앱은 아동을 포함한 누구의 개인정보도 수집하지 않습니다.</p>
+  <h2>5. 광고 동의와 선택</h2>
+  <ul>
+    <li>유럽 경제 지역, 영국, 스위스 등 동의가 필요한 지역에서는 처음 광고를 불러올 때 Google의 동의 화면(UMP)을 보여 주고, 이용자의 선택에 따라 맞춤 광고 여부를 정합니다. 동의하지 않으면 광고를 불러오지 않습니다.</li>
+    <li>이 선택은 앱 설정(카메라 화면 왼쪽 위 톱니)의 "광고 개인정보"에서 언제든 바꿀 수 있습니다.</li>
+    <li>Android 설정의 개인정보 보호 > 광고에서 광고 ID를 재설정하거나 삭제할 수 있고, <a href="https://adssettings.google.com" rel="noopener">Google 광고 설정</a>에서 맞춤 광고를 끌 수 있습니다.</li>
+    <li>광고를 보지 않아도 앱의 무료 기능은 쓸 수 있으며, Premium을 구매하면 광고를 보여 주지 않습니다.</li>
+  </ul>
 
-  <h2>6. 문의와 개인정보 보호책임자</h2>
+  <h2>6. 아동의 개인정보</h2>
+  <p>앱은 아동을 대상으로 하지 않으며, 스튜디오는 아동의 개인정보를 받지 않습니다.</p>
+
+  <h2>7. 문의와 개인정보 보호책임자</h2>
   <ul>
     <li>책임자: 꼰닭 스튜디오 대표</li>
     <li>이메일: <a href="mailto:ggondark2@gmail.com">ggondark2@gmail.com</a></li>
   </ul>
 
-  <h2>7. 방침의 변경</h2>
+  <h2>8. 방침의 변경</h2>
   <p>앱 기능이 바뀌어 처리하는 정보가 달라지면 시행일과 함께 이 페이지에 먼저 공지합니다.</p>
 </article>
 
@@ -78,8 +94,12 @@
   <h2>1. Scope</h2>
   <p>This policy applies to Lensmod (com.ggondark.lensmod, "the app"), an Android app published by ggondark studio. Anything not covered here follows the <a href="../">studio privacy policy</a>.</p>
 
-  <h2>2. What we collect or send</h2>
-  <p>The app does not collect personal information and does not send any data to the studio or to third-party servers. There is no sign-up, login, advertising, analytics or payment in the app.</p>
+  <h2>2. What is collected or sent</h2>
+  <p>The studio runs no sign-up, login or analytics, and receives no personal information on its own servers. Two features are handled by Google:</p>
+  <ul>
+    <li><strong>Rewarded ads (Google AdMob)</strong>: An ad is loaded and shown only when you tap "watch ad" to use a locked style for a while or to save one result without the watermark. No ads appear at launch or while shooting, and there are no banner or interstitial ads. When an ad loads, the Google AdMob SDK collects your advertising ID, IP address, device and app information, and ad impressions and clicks, and uses them to serve and measure ads and to prevent fraud.</li>
+    <li><strong>Premium purchase (Google Play billing)</strong>: Payment is handled by Google Play, and the studio never receives your card or other payment details. The app only receives the purchase status (product ID, purchase token, whether payment is complete) from Google Play to turn on Premium, and checks it again with Google Play each time the app starts.</li>
+  </ul>
 
   <h2>3. Permissions and how they are used</h2>
   <ul>
@@ -90,23 +110,35 @@
   <ul>
     <li>Depth estimation and face detection run on your device using models bundled with the app. Face data is used only to keep faces natural while a style is applied, and is never stored or sent.</li>
     <li>Photos you open from your gallery are also processed only on your device.</li>
-    <li>App settings such as your chosen style and adjustments are kept in the app's local storage and are removed when you uninstall the app.</li>
+    <li>App settings such as your chosen style and adjustments, the remaining time of styles unlocked with an ad, today's ad count, and your Premium status are kept only in the app's local storage and are removed when you uninstall the app.</li>
     <li>When you tap share, the result file is handed to the Android share sheet. What happens next is governed by the app you choose.</li>
   </ul>
 
-  <h2>4. Sharing with third parties</h2>
-  <p>The app does not share personal information with third parties or outsource its processing. Information Google Play handles when you install or update the app is governed by Google's privacy policy.</p>
+  <h2>4. Third parties</h2>
+  <p>The studio does not share personal information with third parties itself. The Google services built into the app process the information described in section 2 under Google's own policies:</p>
+  <ul>
+    <li>Google AdMob (ads): <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>, <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use its services</a></li>
+    <li>Google Play billing (Premium): <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>, <a href="https://play.google.com/about/play-terms/" rel="noopener">Google Play Terms of Service</a></li>
+  </ul>
 
-  <h2>5. Children</h2>
-  <p>The app does not collect personal information from anyone, including children.</p>
+  <h2>5. Ad consent and choices</h2>
+  <ul>
+    <li>In regions that require consent, such as the European Economic Area, the UK and Switzerland, Google's consent form (UMP) appears the first time an ad is loaded, and your choice decides whether ads are personalized. If you do not consent, no ads are loaded.</li>
+    <li>You can change this choice at any time under "Ad privacy" in the app settings (gear at the top left of the camera screen).</li>
+    <li>You can reset or delete your advertising ID in Android Settings > Privacy > Ads, and turn off personalized ads in <a href="https://adssettings.google.com" rel="noopener">Google Ad Settings</a>.</li>
+    <li>All free features work without watching ads, and Premium removes ads entirely.</li>
+  </ul>
 
-  <h2>6. Contact</h2>
+  <h2>6. Children</h2>
+  <p>The app is not directed at children, and the studio does not receive personal information from children.</p>
+
+  <h2>7. Contact</h2>
   <ul>
     <li>Privacy officer: Owner, ggondark studio</li>
     <li>Email: <a href="mailto:ggondark2@gmail.com">ggondark2@gmail.com</a></li>
   </ul>
 
-  <h2>7. Changes</h2>
+  <h2>8. Changes</h2>
   <p>If a change to the app affects what information is handled, the update and its effective date will be posted on this page first.</p>
 </article>
 
@@ -116,21 +148,36 @@
   <h2>1. 適用範囲</h2>
   <p>本ポリシーは、ggondark studio が配信する Android アプリ Lensmod（com.ggondark.lensmod、以下「本アプリ」）に適用されます。ここに記載のない事項は<a href="../">当スタジオのプライバシーポリシー</a>に従います。</p>
   <h2>2. 収集または送信する情報</h2>
-  <p>本アプリは個人情報を収集せず、当スタジオや第三者のサーバーにデータを送信しません。会員登録、ログイン、広告、アクセス解析、決済の機能はありません。</p>
+  <p>当スタジオは会員登録、ログイン、アクセス解析を設けておらず、個人情報を当スタジオのサーバーで受け取りません。ただし次の2つの機能では Google が情報を取り扱います。</p>
+  <ul>
+    <li>リワード広告（Google AdMob）：ロックされた画風をしばらく使う、またはウォーターマークなしで保存するために、利用者が自分で「広告を見る」をタップしたときだけ広告を読み込んで表示します。起動時や撮影中に広告は表示せず、バナー広告やインタースティシャル広告はありません。広告の読み込み時に Google AdMob SDK が広告 ID、IP アドレス、端末とアプリの情報、広告の表示とクリックの記録を収集し、広告の配信、効果測定、不正防止に使います。</li>
+    <li>Premium の購入（Google Play 決済）：決済は Google Play が行い、カードなどの決済情報を当スタジオが受け取ることはありません。本アプリは Premium を有効にするために購入状態（商品 ID、購入トークン、決済完了の有無）だけを Google Play から受け取り、起動するたびに Google Play で再確認します。</li>
+  </ul>
   <h2>3. 権限と利用方法</h2>
   <ul>
     <li>カメラ：画面にリアルタイムで画風をかけ、写真と動画を撮影するために使用します。処理は端末内のみで行います。</li>
     <li>マイク：動画の録画時に音声を記録するために使用します。処理は端末内のみで行います。</li>
     <li>写真と動画の保存：保存をタップした結果をギャラリー（Pictures/Lensmod、Movies/Lensmod）に保存します。</li>
     <li>奥行き推定と顔検出は、本アプリに同梱されたモデルで端末内で計算します。顔の情報は画風をかける際に顔を自然に保つためだけに使い、保存も送信もしません。</li>
-    <li>選んだ画風や調整値などの設定は端末内のアプリ領域にのみ保存され、アプリを削除すると消去されます。</li>
+    <li>選んだ画風や調整値などの設定、広告で解除した画風の残り時間、その日に見た広告の数、Premium の購入状態は端末内のアプリ領域にのみ保存され、アプリを削除すると消去されます。</li>
     <li>共有をタップすると、結果ファイルを Android の共有画面に渡します。その後の扱いは利用者が選んだアプリのポリシーに従います。</li>
   </ul>
   <h2>4. 第三者提供</h2>
-  <p>本アプリは個人情報を第三者に提供せず、処理の委託も行いません。インストールやアップデートの際に Google Play が扱う情報は Google のプライバシーポリシーに従います。</p>
-  <h2>5. お問い合わせ</h2>
+  <p>当スタジオが個人情報を第三者に直接提供することはありません。本アプリに組み込まれた次の Google サービスが第2項の情報を取り扱い、その取り扱いは Google のポリシーに従います。</p>
+  <ul>
+    <li>Google AdMob（広告）：<a href="https://policies.google.com/privacy" rel="noopener">Google プライバシー ポリシー</a>、<a href="https://policies.google.com/technologies/partner-sites" rel="noopener">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a></li>
+    <li>Google Play 決済（Premium）：<a href="https://policies.google.com/privacy" rel="noopener">Google プライバシー ポリシー</a>、<a href="https://play.google.com/about/play-terms/" rel="noopener">Google Play 利用規約</a></li>
+  </ul>
+  <h2>5. 広告の同意と選択</h2>
+  <ul>
+    <li>欧州経済領域、英国、スイスなど同意が必要な地域では、初めて広告を読み込むときに Google の同意画面（UMP）を表示し、利用者の選択に応じてパーソナライズ広告を決めます。同意しない場合は広告を読み込みません。</li>
+    <li>この選択は、アプリの設定（カメラ画面左上の歯車）の「Ad privacy」からいつでも変更できます。</li>
+    <li>Android の設定のプライバシー > 広告で広告 ID をリセットまたは削除でき、<a href="https://adssettings.google.com" rel="noopener">Google 広告設定</a>でパーソナライズ広告をオフにできます。</li>
+    <li>広告を見なくても無料機能は使え、Premium を購入すると広告は表示されません。</li>
+  </ul>
+  <h2>6. お問い合わせ</h2>
   <p>ggondark studio 代表 <a href="mailto:ggondark2@gmail.com">ggondark2@gmail.com</a></p>
-  <h2>6. 変更</h2>
+  <h2>7. 変更</h2>
   <p>アプリの機能変更により取り扱う情報が変わる場合は、施行日とともにこのページで事前にお知らせします。</p>
 </article>
 
@@ -140,21 +187,36 @@
   <h2>1. 適用範圍</h2>
   <p>本政策適用於 ggondark studio 發行的 Android App Lensmod（com.ggondark.lensmod，以下稱「本 App」）。未載明的事項依<a href="../">本工作室隱私權政策</a>辦理。</p>
   <h2>2. 蒐集或傳送的資料</h2>
-  <p>本 App 不蒐集個人資料，也不會將任何資料傳送到本工作室或第三方的伺服器。App 內沒有註冊、登入、廣告、流量分析或付款功能。</p>
+  <p>本工作室沒有註冊、登入或流量分析功能，也不會在本工作室的伺服器接收個人資料。不過，下列兩項功能由 Google 處理資訊。</p>
+  <ul>
+    <li>獎勵廣告（Google AdMob）：只有在您為了暫時使用上鎖的畫風，或為了不加浮水印儲存而親自點選「觀看廣告」時，才會載入並顯示廣告。開啟 App 時與拍攝時不會顯示廣告，也沒有橫幅廣告或插頁式廣告。載入廣告時，Google AdMob SDK 會蒐集廣告 ID、IP 位址、裝置與 App 資訊，以及廣告曝光與點擊紀錄，用於提供與衡量廣告及防止濫用。</li>
+    <li>購買 Premium（Google Play 付款）：付款由 Google Play 處理，本工作室不會取得信用卡等付款資訊。本 App 只會從 Google Play 取得購買狀態（商品 ID、購買憑證、是否完成付款）以開啟 Premium，並在每次開啟 App 時向 Google Play 重新確認。</li>
+  </ul>
   <h2>3. 權限與使用方式</h2>
   <ul>
     <li>相機：用於在畫面上即時套用畫風，以及拍攝照片和影片，僅在裝置內處理。</li>
     <li>麥克風：用於錄影時一併錄下聲音，僅在裝置內處理。</li>
     <li>儲存照片和影片：按下儲存後，將結果存到相簿（Pictures/Lensmod、Movies/Lensmod）。</li>
     <li>深度估計與臉部偵測使用 App 內建的模型在裝置內計算。臉部資訊只用於套用畫風時讓臉部保持自然，不會儲存或傳送。</li>
-    <li>所選畫風與調整值等設定只存放在裝置內的 App 儲存空間，解除安裝 App 時會一併刪除。</li>
+    <li>所選畫風與調整值等設定、以廣告解鎖的畫風剩餘時間、當天觀看的廣告次數，以及 Premium 購買狀態，只存放在裝置內的 App 儲存空間，解除安裝 App 時會一併刪除。</li>
     <li>按下分享時，結果檔案會交給 Android 分享畫面，之後的處理依您選擇的 App 的政策辦理。</li>
   </ul>
   <h2>4. 提供給第三方</h2>
-  <p>本 App 不會將個人資料提供給第三方，也不委託他人處理。安裝與更新時由 Google Play 處理的資訊，依 Google 的隱私權政策辦理。</p>
-  <h2>5. 聯絡方式</h2>
+  <p>本工作室不會直接將個人資料提供給第三方。內建於本 App 的下列 Google 服務會處理第 2 項所述的資訊，並依 Google 的政策辦理。</p>
+  <ul>
+    <li>Google AdMob（廣告）：<a href="https://policies.google.com/privacy" rel="noopener">Google 隱私權政策</a>、<a href="https://policies.google.com/technologies/partner-sites" rel="noopener">Google 如何使用採用 Google 服務的網站或應用程式所提供的資訊</a></li>
+    <li>Google Play 付款（Premium）：<a href="https://policies.google.com/privacy" rel="noopener">Google 隱私權政策</a>、<a href="https://play.google.com/about/play-terms/" rel="noopener">Google Play 服務條款</a></li>
+  </ul>
+  <h2>5. 廣告同意與選擇</h2>
+  <ul>
+    <li>在歐洲經濟區、英國、瑞士等需要同意的地區，第一次載入廣告時會顯示 Google 的同意畫面（UMP），並依您的選擇決定是否提供個人化廣告。若不同意，就不會載入廣告。</li>
+    <li>您可以隨時在 App 設定（相機畫面左上角的齒輪）的「Ad privacy」變更這項選擇。</li>
+    <li>您可以在 Android 設定的隱私權 > 廣告重設或刪除廣告 ID，也可以在 <a href="https://adssettings.google.com" rel="noopener">Google 廣告設定</a>關閉個人化廣告。</li>
+    <li>不看廣告也能使用免費功能，購買 Premium 後就不會顯示廣告。</li>
+  </ul>
+  <h2>6. 聯絡方式</h2>
   <p>ggondark studio 負責人 <a href="mailto:ggondark2@gmail.com">ggondark2@gmail.com</a></p>
-  <h2>6. 政策變更</h2>
+  <h2>7. 政策變更</h2>
   <p>若 App 功能變更導致處理的資訊不同，會先在此頁面公告變更內容與生效日期。</p>
 </article>
 </main>
