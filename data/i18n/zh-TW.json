@@ -39,5 +39,18 @@
   "contact.copyFail": "無法複製，請手動選取地址。",
   "footer.brand": "ggondark studio",
   "lost.title": "迷路的小雞",
-  "lost.body": "找不到這個頁面。"
+  "lost.body": "找不到這個頁面。",
+  "atelier.title": "Atelier Paint",
+  "atelier.tag": "平板繪圖 App",
+  "atelier.soon": "即將上架",
+  "atelier.released": "已上架",
+  "atelier.badgeAlt": "在 Google Play 立即下載",
+  "atelier.video": "Atelier Paint 介紹影片",
+  "atelier.channel": "YouTube",
+  "atelier.f.brush": "200+ 筆刷",
+  "atelier.f.layers": "圖層",
+  "atelier.f.comic": "條漫",
+  "atelier.f.perspective": "透視尺",
+  "atelier.f.curves": "色彩調整",
+  "atelier.f.once": "一次買斷"
 }

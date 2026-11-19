@@ -39,5 +39,18 @@
   "contact.copyFail": "복사하지 못했어요. 주소를 직접 선택해 주세요.",
   "footer.brand": "꼰닭 스튜디오 (ggondark studio)",
   "lost.title": "길을 잃은 병아리",
-  "lost.body": "찾는 페이지가 없어요."
+  "lost.body": "찾는 페이지가 없어요.",
+  "atelier.title": "Atelier Paint",
+  "atelier.tag": "태블릿 그림 앱",
+  "atelier.soon": "곧 출시",
+  "atelier.released": "출시",
+  "atelier.badgeAlt": "Google Play에서 다운로드",
+  "atelier.video": "Atelier Paint 소개 영상",
+  "atelier.channel": "YouTube",
+  "atelier.f.brush": "브러시 200+",
+  "atelier.f.layers": "레이어",
+  "atelier.f.comic": "웹툰",
+  "atelier.f.perspective": "원근",
+  "atelier.f.curves": "색 보정",
+  "atelier.f.once": "구독 없음"
 }

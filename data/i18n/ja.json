@@ -39,5 +39,18 @@
   "contact.copyFail": "コピーできませんでした。アドレスを直接選択してください。",
   "footer.brand": "ggondark studio",
   "lost.title": "迷子のひよこ",
-  "lost.body": "お探しのページは見つかりませんでした。"
+  "lost.body": "お探しのページは見つかりませんでした。",
+  "atelier.title": "Atelier Paint",
+  "atelier.tag": "タブレット用お絵描きアプリ",
+  "atelier.soon": "近日公開",
+  "atelier.released": "公開中",
+  "atelier.badgeAlt": "Google Play で手に入れよう",
+  "atelier.video": "Atelier Paint 紹介動画",
+  "atelier.channel": "YouTube",
+  "atelier.f.brush": "ブラシ200種以上",
+  "atelier.f.layers": "レイヤー",
+  "atelier.f.comic": "縦読みマンガ",
+  "atelier.f.perspective": "パース定規",
+  "atelier.f.curves": "色調補正",
+  "atelier.f.once": "買い切り"
 }

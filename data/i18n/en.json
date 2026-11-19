@@ -39,5 +39,18 @@
   "contact.copyFail": "Couldn't copy. Please select the address manually.",
   "footer.brand": "ggondark studio",
   "lost.title": "A lost chick",
-  "lost.body": "This page doesn't exist."
+  "lost.body": "This page doesn't exist.",
+  "atelier.title": "Atelier Paint",
+  "atelier.tag": "Drawing app for tablets",
+  "atelier.soon": "Coming soon",
+  "atelier.released": "Out now",
+  "atelier.badgeAlt": "Get it on Google Play",
+  "atelier.video": "Atelier Paint trailer",
+  "atelier.channel": "YouTube",
+  "atelier.f.brush": "200+ brushes",
+  "atelier.f.layers": "Layers",
+  "atelier.f.comic": "Webtoon",
+  "atelier.f.perspective": "Perspective",
+  "atelier.f.curves": "Color curves",
+  "atelier.f.once": "Pay once"
 }
