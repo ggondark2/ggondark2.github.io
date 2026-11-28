@@ -42,7 +42,7 @@
   <h2>2. 수집하거나 전송하는 정보</h2>
   <p>스튜디오는 회원가입, 로그인, 방문 분석 기능을 두지 않으며 개인정보를 스튜디오 서버로 받지 않습니다. 다만 아래 두 기능은 Google이 정보를 처리합니다.</p>
   <ul>
-    <li><strong>보상형 광고 (Google AdMob)</strong>: 이용자가 잠긴 화풍을 잠시 쓰거나 워터마크 없이 저장하려고 직접 "광고 보기"를 누를 때만 광고를 불러와 보여 줍니다. 앱을 켤 때나 촬영 중에는 광고를 띄우지 않으며 배너, 전면 광고는 없습니다. 광고를 불러올 때 Google AdMob SDK가 광고 ID, IP 주소, 기기와 앱 정보, 광고 노출과 클릭 기록을 수집해 광고 제공, 측정, 부정 사용 방지에 씁니다.</li>
+    <li><strong>보상형 광고 (Google AdMob)</strong>: 이용자가 잠긴 화풍을 잠시 쓰거나 워터마크 없이 저장하려고 직접 "광고 보기"를 누를 때만 광고를 불러와 보여 줍니다. 앱을 켤 때나 촬영 중에는 광고를 띄우지 않으며 배너, 전면 광고는 없습니다. 광고를 불러올 때 Google AdMob SDK가 광고 ID, IP 주소, 기기와 앱 정보, 광고 노출과 클릭 기록을 수집해 광고 제공, 측정, 부정 사용 방지에 쓰며, 이 과정에서 IP 기반의 대략적인 위치가 쓰일 수 있습니다. 앱 자체는 위치 권한을 요청하지 않습니다.</li>
     <li><strong>Premium 구매 (Google Play 결제)</strong>: 결제는 Google Play가 처리하며 카드 등 결제 정보는 스튜디오가 받지 않습니다. 앱은 구매 상태(상품 ID, 구매 토큰, 결제 완료 여부)만 Google Play에서 받아 Premium을 켜고, 앱을 켤 때마다 Google Play에 다시 확인합니다.</li>
   </ul>
 
@@ -50,12 +50,11 @@
   <ul>
     <li><strong>카메라</strong>: 화면에 실시간으로 화풍을 입히고 사진과 영상을 찍기 위해 (기기 안에서만 처리)</li>
     <li><strong>마이크</strong>: 영상을 녹화할 때 소리를 함께 담기 위해 (기기 안에서만 처리)</li>
-    <li><strong>사진과 동영상 저장</strong>: 이용자가 저장을 누른 결과를 갤러리에 저장하기 위해. 기본 저장 위치는 Pictures/Lensmod, Movies/Lensmod이고, 설정에서 DCIM/Lensmod를 고를 수 있습니다 (기기에 저장)</li>
-    <li><strong>위치 (선택)</strong>: 기본은 꺼져 있습니다. 이용자가 설정에서 직접 켜고 위치 권한을 허용하면, 찍은 사진의 EXIF에 GPS 좌표를 기기 안에서 적습니다. 앱은 위치를 기기 밖으로 보내지 않으며 서버에 저장하지도 않습니다. 영상에는 적지 않습니다. 사진을 공유하거나 원본을 다른 곳으로 보내면 파일에 든 위치도 함께 전달되니 유의해 주세요. 2번의 광고(AdMob)가 대략적인 위치를 쓸 수 있다는 점은 이와 별개입니다.</li>
+    <li><strong>사진과 동영상 저장</strong>: 이용자가 저장을 누른 결과를 갤러리에 저장하기 위해. 기본 저장 위치는 Pictures/Lensmod, Movies/Lensmod이고, 설정에서 DCIM/Lensmod를 고르거나 시스템 폴더 선택기로 원하는 폴더를 직접 고를 수 있습니다. 고른 폴더를 쓸 수 없게 되면 기본 위치에 저장합니다. 별도의 저장소 권한은 요청하지 않습니다 (기기에 저장)</li>
   </ul>
   <ul>
-    <li>장면의 깊이 추정과 얼굴 찾기는 앱에 들어 있는 모델로 기기 안에서 계산합니다. 얼굴 정보는 화풍을 입힐 때 얼굴을 자연스럽게 지키는 데만 쓰고 저장하거나 전송하지 않으며, 설정의 "얼굴 보정"에서 끌 수 있습니다.</li>
-    <li>사진은 기기의 갤러리 폴더(기본 Pictures/Lensmod, 설정에서 DCIM/Lensmod)에 저장됩니다. 설정에서 "원본 함께 저장"을 켜면 카메라로 찍은 사진의 화풍 전 원본도 같은 방식으로 기기에 함께 저장하며, 어디로도 전송하지 않습니다.</li>
+    <li>장면의 깊이 추정과 얼굴 감지는 앱에 들어 있는 모델로 기기 안에서만 계산합니다. 얼굴 정보는 화풍을 입힐 때 얼굴을 자연스럽게 표현하는 데만 쓰고 저장하거나 전송하지 않습니다. 촬영 화면의 "디테일" 패널 맨 아래 토글에서 얼굴 감지를 끌 수 있으며, 끄면 앱이 얼굴 모델을 불러오지도 실행하지도 않아 사람을 감지하지 않습니다.</li>
+    <li>사진은 기기의 갤러리 폴더(기본 Pictures/Lensmod, 설정에서 DCIM/Lensmod 또는 이용자가 시스템 폴더 선택기로 직접 고른 폴더)에 저장됩니다. 설정에서 "원본 함께 저장"을 켜면 카메라로 찍은 사진의 화풍 전 원본도 같은 방식으로 기기에 함께 저장하며, 어디로도 전송하지 않습니다.</li>
     <li>이용자가 갤러리에서 불러온 사진도 기기 안에서만 처리합니다.</li>
     <li>고른 화풍, 조절 값 같은 앱 설정과 광고로 연 화풍의 남은 시간, 오늘 본 광고 수, Premium 구매 상태는 기기 안의 앱 저장소에만 저장되고, 앱을 삭제하면 함께 지워집니다.</li>
     <li>공유 버튼을 누르면 Android 공유 화면으로 결과 파일을 넘깁니다. 이후 처리는 이용자가 고른 앱의 방침을 따릅니다.</li>
@@ -108,7 +107,7 @@
   <h2>2. What is collected or sent</h2>
   <p>The studio runs no sign-up, login or analytics, and receives no personal information on its own servers. Two features are handled by Google:</p>
   <ul>
-    <li><strong>Rewarded ads (Google AdMob)</strong>: An ad is loaded and shown only when you tap "watch ad" to use a locked style for a while or to save one result without the watermark. No ads appear at launch or while shooting, and there are no banner or interstitial ads. When an ad loads, the Google AdMob SDK collects your advertising ID, IP address, device and app information, and ad impressions and clicks, and uses them to serve and measure ads and to prevent fraud.</li>
+    <li><strong>Rewarded ads (Google AdMob)</strong>: An ad is loaded and shown only when you tap "watch ad" to use a locked style for a while or to save one result without the watermark. No ads appear at launch or while shooting, and there are no banner or interstitial ads. When an ad loads, the Google AdMob SDK collects your advertising ID, IP address, device and app information, and ad impressions and clicks, and uses them to serve and measure ads and to prevent fraud; this may involve approximate (IP-based) location. The app itself does not request location permission.</li>
     <li><strong>Premium purchase (Google Play billing)</strong>: Payment is handled by Google Play, and the studio never receives your card or other payment details. The app only receives the purchase status (product ID, purchase token, whether payment is complete) from Google Play to turn on Premium, and checks it again with Google Play each time the app starts.</li>
   </ul>
 
@@ -116,12 +115,11 @@
   <ul>
     <li><strong>Camera</strong>: Showing the live styled view and taking photos and videos (processed on your device only)</li>
     <li><strong>Microphone</strong>: Recording sound with your videos (processed on your device only)</li>
-    <li><strong>Saving photos and videos</strong>: Saving results to your gallery when you tap save. The default folders are Pictures/Lensmod and Movies/Lensmod, and you can choose DCIM/Lensmod in settings (stored on your device)</li>
-    <li><strong>Location (optional)</strong>: Off by default. If you turn it on in settings and allow the location permission, GPS coordinates are written into the photo's EXIF data on your device. The app does not send your location off the device or store it on a server. Location is not written into videos. If you share a photo or send the original elsewhere, the location inside the file goes with it. This is separate from the ads (AdMob) in section 2, which may use approximate location.</li>
+    <li><strong>Saving photos and videos</strong>: Saving results to your gallery when you tap save. The default folders are Pictures/Lensmod and Movies/Lensmod, and in settings you can choose DCIM/Lensmod or pick a folder of your own with the system folder picker. If access to the folder you chose is lost, results are saved to the default location. No extra storage permission is requested (stored on your device)</li>
   </ul>
   <ul>
-    <li>Depth estimation and face detection run on your device using models bundled with the app. Face data is used only to keep faces natural while a style is applied, and is never stored or sent. You can turn face detection off with "Face protection" in settings.</li>
-    <li>Photos are saved to your device's gallery folder (Pictures/Lensmod by default, or DCIM/Lensmod if you choose it in settings). If you turn on "Keep original" in settings, the unstyled original of a photo taken with the camera is saved to your device the same way. It is not sent anywhere.</li>
+    <li>Depth estimation and face detection run only on your device using models bundled with the app. Face data is used only to render faces naturally while a style is applied, and is never stored or sent. You can turn face detection off with the toggle at the bottom of the "Detail" panel on the camera screen. When it is off, the app does not load or run the face model, so no people are detected.</li>
+    <li>Photos are saved to your device's gallery folder (Pictures/Lensmod by default, DCIM/Lensmod if you choose it in settings, or a folder you pick yourself with the system folder picker). If you turn on "Keep original" in settings, the unstyled original of a photo taken with the camera is saved to your device the same way. It is not sent anywhere.</li>
     <li>Photos you open from your gallery are also processed only on your device.</li>
     <li>App settings such as your chosen style and adjustments, the remaining time of styles unlocked with an ad, today's ad count, and your Premium status are kept only in the app's local storage and are removed when you uninstall the app.</li>
     <li>When you tap share, the result file is handed to the Android share sheet. What happens next is governed by the app you choose.</li>
@@ -172,17 +170,16 @@
   <h2>2. 収集または送信する情報</h2>
   <p>当スタジオは会員登録、ログイン、アクセス解析を設けておらず、個人情報を当スタジオのサーバーで受け取りません。ただし次の2つの機能では Google が情報を取り扱います。</p>
   <ul>
-    <li>リワード広告（Google AdMob）：ロックされた画風をしばらく使う、またはウォーターマークなしで保存するために、利用者が自分で「広告を見る」をタップしたときだけ広告を読み込んで表示します。起動時や撮影中に広告は表示せず、バナー広告やインタースティシャル広告はありません。広告の読み込み時に Google AdMob SDK が広告 ID、IP アドレス、端末とアプリの情報、広告の表示とクリックの記録を収集し、広告の配信、効果測定、不正防止に使います。</li>
+    <li>リワード広告（Google AdMob）：ロックされた画風をしばらく使う、またはウォーターマークなしで保存するために、利用者が自分で「広告を見る」をタップしたときだけ広告を読み込んで表示します。起動時や撮影中に広告は表示せず、バナー広告やインタースティシャル広告はありません。広告の読み込み時に Google AdMob SDK が広告 ID、IP アドレス、端末とアプリの情報、広告の表示とクリックの記録を収集し、広告の配信、効果測定、不正防止に使い、その際に IP に基づく大まかな位置情報が使われる場合があります。本アプリ自体は位置情報の権限を求めません。</li>
     <li>Premium の購入（Google Play 決済）：決済は Google Play が行い、カードなどの決済情報を当スタジオが受け取ることはありません。本アプリは Premium を有効にするために購入状態（商品 ID、購入トークン、決済完了の有無）だけを Google Play から受け取り、起動するたびに Google Play で再確認します。</li>
   </ul>
   <h2>3. 権限と利用方法</h2>
   <ul>
     <li>カメラ：画面にリアルタイムで画風をかけ、写真と動画を撮影するために使用します。処理は端末内のみで行います。</li>
     <li>マイク：動画の録画時に音声を記録するために使用します。処理は端末内のみで行います。</li>
-    <li>写真と動画の保存：保存をタップした結果をギャラリーに保存します。保存先は初期設定で Pictures/Lensmod と Movies/Lensmod で、設定で DCIM/Lensmod も選べます。</li>
-    <li>位置情報（任意）：初期設定ではオフです。利用者が設定で自分でオンにして位置情報の権限を許可すると、撮影した写真の EXIF に GPS 座標を端末内で書き込みます。本アプリは位置情報を端末の外へ送信せず、サーバーにも保存しません。動画には書き込みません。写真を共有したり原本を別の場所へ送ったりすると、ファイルに含まれる位置情報も一緒に渡されますのでご注意ください。第2項の広告（AdMob）が大まかな位置情報を使う場合があることとは別の話です。</li>
-    <li>奥行き推定と顔検出は、本アプリに同梱されたモデルで端末内で計算します。顔の情報は画風をかける際に顔を自然に保つためだけに使い、保存も送信もしません。設定の「顔の保護」でオフにできます。</li>
-    <li>写真は端末のギャラリーフォルダ（初期設定は Pictures/Lensmod、設定で選べば DCIM/Lensmod）に保存されます。設定で「原本を残す」をオンにすると、カメラで撮った写真の画風をかける前の原本も同じように端末に保存します。どこにも送信しません。</li>
+    <li>写真と動画の保存：保存をタップした結果をギャラリーに保存します。保存先は初期設定で Pictures/Lensmod と Movies/Lensmod で、設定で DCIM/Lensmod を選ぶか、システムのフォルダ選択画面で好きなフォルダを自分で選べます。選んだフォルダにアクセスできなくなった場合は、初期の保存先に保存します。追加のストレージ権限は求めません。</li>
+    <li>奥行き推定と顔検出は、本アプリに同梱されたモデルで端末内でのみ計算します。顔の情報は画風をかける際に顔を自然に表現するためだけに使い、保存も送信もしません。撮影画面の「ディテール」パネル下部のトグルで顔検出をオフにでき、オフにすると本アプリは顔モデルを読み込まず実行もしないため、人物を検出しません。</li>
+    <li>写真は端末のギャラリーフォルダ（初期設定は Pictures/Lensmod、設定で選べば DCIM/Lensmod、またはシステムのフォルダ選択画面で自分で選んだフォルダ）に保存されます。設定で「原本を残す」をオンにすると、カメラで撮った写真の画風をかける前の原本も同じように端末に保存します。どこにも送信しません。</li>
     <li>選んだ画風や調整値などの設定、広告で解除した画風の残り時間、その日に見た広告の数、Premium の購入状態は端末内のアプリ領域にのみ保存され、アプリを削除すると消去されます。</li>
     <li>共有をタップすると、結果ファイルを Android の共有画面に渡します。その後の扱いは利用者が選んだアプリのポリシーに従います。</li>
   </ul>
@@ -222,17 +219,16 @@
   <h2>2. 蒐集或傳送的資料</h2>
   <p>本工作室沒有註冊、登入或流量分析功能，也不會在本工作室的伺服器接收個人資料。不過，下列兩項功能由 Google 處理資訊。</p>
   <ul>
-    <li>獎勵廣告（Google AdMob）：只有在您為了暫時使用上鎖的畫風，或為了不加浮水印儲存而親自點選「觀看廣告」時，才會載入並顯示廣告。開啟 App 時與拍攝時不會顯示廣告，也沒有橫幅廣告或插頁式廣告。載入廣告時，Google AdMob SDK 會蒐集廣告 ID、IP 位址、裝置與 App 資訊，以及廣告曝光與點擊紀錄，用於提供與衡量廣告及防止濫用。</li>
+    <li>獎勵廣告（Google AdMob）：只有在您為了暫時使用上鎖的畫風，或為了不加浮水印儲存而親自點選「觀看廣告」時，才會載入並顯示廣告。開啟 App 時與拍攝時不會顯示廣告，也沒有橫幅廣告或插頁式廣告。載入廣告時，Google AdMob SDK 會蒐集廣告 ID、IP 位址、裝置與 App 資訊，以及廣告曝光與點擊紀錄，用於提供與衡量廣告及防止濫用，過程中可能會使用依 IP 判定的大致位置。本 App 本身不會要求位置權限。</li>
     <li>購買 Premium（Google Play 付款）：付款由 Google Play 處理，本工作室不會取得信用卡等付款資訊。本 App 只會從 Google Play 取得購買狀態（商品 ID、購買憑證、是否完成付款）以開啟 Premium，並在每次開啟 App 時向 Google Play 重新確認。</li>
   </ul>
   <h2>3. 權限與使用方式</h2>
   <ul>
     <li>相機：用於在畫面上即時套用畫風，以及拍攝照片和影片，僅在裝置內處理。</li>
     <li>麥克風：用於錄影時一併錄下聲音，僅在裝置內處理。</li>
-    <li>儲存照片和影片：按下儲存後，將結果存到相簿。預設儲存位置為 Pictures/Lensmod 與 Movies/Lensmod，也可以在設定中選擇 DCIM/Lensmod。</li>
-    <li>位置資訊（選用）：預設為關閉。若您在設定中自行開啟並允許位置權限，會在裝置內將 GPS 座標寫入所拍照片的 EXIF。本 App 不會將位置傳送到裝置外，也不會存放在伺服器上。影片不會寫入位置。若分享照片或將原始檔寄到其他地方，檔案中的位置資訊也會一併傳出，請留意。這與第 2 項的廣告（AdMob）可能使用大致位置無關，兩者各自獨立。</li>
-    <li>深度估計與臉部偵測使用 App 內建的模型在裝置內計算。臉部資訊只用於套用畫風時讓臉部保持自然，不會儲存或傳送，也可以在設定的「臉部保護」中關閉。</li>
-    <li>照片會儲存在裝置的相簿資料夾（預設 Pictures/Lensmod，在設定中選擇時為 DCIM/Lensmod）。若在設定中開啟「保留原圖」，用相機拍攝的照片在套用畫風前的原始檔也會以同樣方式存在裝置上，不會傳送到任何地方。</li>
+    <li>儲存照片和影片：按下儲存後，將結果存到相簿。預設儲存位置為 Pictures/Lensmod 與 Movies/Lensmod，也可以在設定中選擇 DCIM/Lensmod，或透過系統資料夾選擇器自行選擇資料夾。若無法再存取所選資料夾，會改存到預設位置。不會額外要求儲存空間權限。</li>
+    <li>深度估計與臉部偵測使用 App 內建的模型，僅在裝置內計算。臉部資訊只用於套用畫風時自然呈現臉部，不會儲存或傳送。您可以在拍攝畫面「細節」面板底部的開關關閉臉部偵測；關閉後，本 App 不會載入或執行臉部模型，因此不會偵測人物。</li>
+    <li>照片會儲存在裝置的相簿資料夾（預設 Pictures/Lensmod，在設定中選擇時為 DCIM/Lensmod，或透過系統資料夾選擇器自行選擇的資料夾）。若在設定中開啟「保留原圖」，用相機拍攝的照片在套用畫風前的原始檔也會以同樣方式存在裝置上，不會傳送到任何地方。</li>
     <li>所選畫風與調整值等設定、以廣告解鎖的畫風剩餘時間、當天觀看的廣告次數，以及 Premium 購買狀態，只存放在裝置內的 App 儲存空間，解除安裝 App 時會一併刪除。</li>
     <li>按下分享時，結果檔案會交給 Android 分享畫面，之後的處理依您選擇的 App 的政策辦理。</li>
   </ul>
