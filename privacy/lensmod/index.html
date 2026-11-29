@@ -56,7 +56,6 @@
     <li>장면의 깊이 추정과 얼굴 감지는 앱에 들어 있는 모델로 기기 안에서만 계산합니다. 얼굴 정보는 화풍을 입힐 때 얼굴을 자연스럽게 표현하는 데만 쓰고 저장하거나 전송하지 않습니다. 촬영 화면의 "디테일" 패널 맨 아래 토글에서 얼굴 감지를 끌 수 있으며, 끄면 앱이 얼굴 모델을 불러오지도 실행하지도 않아 사람을 감지하지 않습니다.</li>
     <li>사진은 기기의 갤러리 폴더(기본 Lensmod 폴더, 설정에서 카메라 폴더 DCIM/Camera 또는 이용자가 시스템 폴더 선택기로 직접 고른 폴더)에 저장됩니다. 설정에서 "원본 함께 저장"을 켜면 카메라로 찍은 사진의 화풍 전 원본도 같은 방식으로 기기에 함께 저장하며, 어디로도 전송하지 않습니다.</li>
     <li>이용자가 갤러리에서 불러온 사진도 기기 안에서만 처리합니다.</li>
-    <li>앱은 마지막으로 저장한 파일의 위치(기기 안 주소)를 기기에만 기억해 촬영 화면에 썸네일을 보이고 갤러리 앱으로 엽니다. 갤러리의 다른 사진을 읽는 권한은 요청하지 않으며, 이 정보는 기기 밖으로 보내지 않습니다. 저장 뒤 "갤러리 열기"를 누르면 기기의 갤러리(사진) 앱에 그 파일 하나를 읽을 권한만 넘깁니다.</li>
     <li>고른 화풍, 조절 값 같은 앱 설정과 광고로 연 화풍의 남은 시간, 오늘 본 광고 수, Premium 구매 상태는 기기 안의 앱 저장소에만 저장되고, 앱을 삭제하면 함께 지워집니다.</li>
     <li>공유 버튼을 누르면 Android 공유 화면으로 결과 파일을 넘깁니다. 이후 처리는 이용자가 고른 앱의 방침을 따릅니다.</li>
   </ul>
@@ -122,7 +121,6 @@
     <li>Depth estimation and face detection run only on your device using models bundled with the app. Face data is used only to render faces naturally while a style is applied, and is never stored or sent. You can turn face detection off with the toggle at the bottom of the "Detail" panel on the camera screen. When it is off, the app does not load or run the face model, so no people are detected.</li>
     <li>Photos are saved to your device's gallery folder (the Lensmod folder by default, the camera folder DCIM/Camera if you choose it in settings, or a folder you pick yourself with the system folder picker). If you turn on "Keep original" in settings, the unstyled original of a photo taken with the camera is saved to your device the same way. It is not sent anywhere.</li>
     <li>Photos you open from your gallery are also processed only on your device.</li>
-    <li>The app remembers the location (an on-device address) of the most recently saved file, only on your device, to show a thumbnail on the camera screen and to open it in your gallery app. It does not request permission to read other photos in your gallery, and this information is never sent off your device. When you tap "Open gallery" after saving, the gallery (photos) app on your device is granted permission to read that single file only.</li>
     <li>App settings such as your chosen style and adjustments, the remaining time of styles unlocked with an ad, today's ad count, and your Premium status are kept only in the app's local storage and are removed when you uninstall the app.</li>
     <li>When you tap share, the result file is handed to the Android share sheet. What happens next is governed by the app you choose.</li>
   </ul>
@@ -182,7 +180,6 @@
     <li>写真と動画の保存：保存をタップした結果をギャラリーに保存します。保存先は設定で、端末のカメラフォルダ（DCIM/Camera）、Lensmod フォルダ（初期設定。写真は Pictures/Lensmod、動画は Movies/Lensmod）、またはシステムのフォルダ選択画面で自分で選んだフォルダから選べます。選んだフォルダにアクセスできなくなった場合は、Lensmod フォルダに保存してお知らせします。追加のストレージ権限は求めません。</li>
     <li>奥行き推定と顔検出は、本アプリに同梱されたモデルで端末内でのみ計算します。顔の情報は画風をかける際に顔を自然に表現するためだけに使い、保存も送信もしません。撮影画面の「ディテール」パネル下部のトグルで顔検出をオフにでき、オフにすると本アプリは顔モデルを読み込まず実行もしないため、人物を検出しません。</li>
     <li>写真は端末のギャラリーフォルダ（初期設定は Lensmod フォルダ、設定で選べばカメラフォルダ DCIM/Camera、またはシステムのフォルダ選択画面で自分で選んだフォルダ）に保存されます。設定で「原本を残す」をオンにすると、カメラで撮った写真の画風をかける前の原本も同じように端末に保存します。どこにも送信しません。</li>
-    <li>本アプリは最後に保存したファイルの場所（端末内のアドレス）を端末内にのみ記憶し、撮影画面にサムネイルを表示してギャラリーアプリで開くために使います。ギャラリーにある他の写真を読み取る権限は求めず、この情報を端末の外に送信することはありません。保存後に「ギャラリーを開く」をタップすると、端末のギャラリー（フォト）アプリに、そのファイル1つだけを読み取る権限を渡します。</li>
     <li>選んだ画風や調整値などの設定、広告で解除した画風の残り時間、その日に見た広告の数、Premium の購入状態は端末内のアプリ領域にのみ保存され、アプリを削除すると消去されます。</li>
     <li>共有をタップすると、結果ファイルを Android の共有画面に渡します。その後の扱いは利用者が選んだアプリのポリシーに従います。</li>
   </ul>
@@ -232,7 +229,6 @@
     <li>儲存照片和影片：按下儲存後，將結果存到相簿。儲存位置可在設定中選擇裝置的相機資料夾（DCIM/Camera）、Lensmod 資料夾（預設：相片為 Pictures/Lensmod，影片為 Movies/Lensmod），或透過系統資料夾選擇器自行選擇的資料夾。若無法再存取所選資料夾，會改存到 Lensmod 資料夾並通知您。不會額外要求儲存空間權限。</li>
     <li>深度估計與臉部偵測使用 App 內建的模型，僅在裝置內計算。臉部資訊只用於套用畫風時自然呈現臉部，不會儲存或傳送。您可以在拍攝畫面「細節」面板底部的開關關閉臉部偵測；關閉後，本 App 不會載入或執行臉部模型，因此不會偵測人物。</li>
     <li>照片會儲存在裝置的相簿資料夾（預設為 Lensmod 資料夾，在設定中選擇時為相機資料夾 DCIM/Camera，或透過系統資料夾選擇器自行選擇的資料夾）。若在設定中開啟「保留原圖」，用相機拍攝的照片在套用畫風前的原始檔也會以同樣方式存在裝置上，不會傳送到任何地方。</li>
-    <li>本 App 只在裝置上記住最近一次儲存檔案的位置（裝置內的位址），用來在拍攝畫面顯示縮圖，並以相簿 App 開啟。不會要求讀取相簿中其他照片的權限，這項資訊也不會傳送到裝置以外。儲存後按下「開啟相簿」時，只會授權裝置上的相簿（照片）App 讀取該單一檔案。</li>
     <li>所選畫風與調整值等設定、以廣告解鎖的畫風剩餘時間、當天觀看的廣告次數，以及 Premium 購買狀態，只存放在裝置內的 App 儲存空間，解除安裝 App 時會一併刪除。</li>
     <li>按下分享時，結果檔案會交給 Android 分享畫面，之後的處理依您選擇的 App 的政策辦理。</li>
   </ul>
