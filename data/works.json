@@ -2,25 +2,48 @@
   "version": 1,
   "works": [
     {
-      "id": "first",
+      "id": "atelier-paint",
       "code": "PROJECT 01",
-      "kind": "secret",
-      "status": "incubating",
+      "kind": "app",
+      "status": "hatched",
       "name": {
-        "ko": "첫 작품",
-        "en": "First title",
-        "ja": "最初の作品",
-        "zh-TW": "首款作品"
+        "ko": "Atelier Paint",
+        "en": "Atelier Paint",
+        "ja": "Atelier Paint",
+        "zh-TW": "Atelier Paint"
       },
       "summary": {
-        "ko": "곧 공개",
-        "en": "Coming soon",
-        "ja": "近日公開",
-        "zh-TW": "即將公開"
+        "ko": "태블릿 그림 앱",
+        "en": "Drawing app for tablets",
+        "ja": "タブレット用お絵描きアプリ",
+        "zh-TW": "平板繪圖 App"
+      },
+      "icon": "assets/img/atelier-paint-icon.png",
+      "stores": {
+        "googlePlay": "https://play.google.com/store/apps/details?id=com.ggondark.atelierpaint"
+      },
+      "privacy": "privacy/"
+    },
+    {
+      "id": "lensmod",
+      "code": "PROJECT 02",
+      "kind": "app",
+      "status": "incubating",
+      "name": {
+        "ko": "Lensmod",
+        "en": "Lensmod",
+        "ja": "Lensmod",
+        "zh-TW": "Lensmod"
+      },
+      "summary": {
+        "ko": "게임 화풍 카메라 (개발 중)",
+        "en": "Game-style filter camera (in development)",
+        "ja": "ゲーム風フィルターカメラ（開発中）",
+        "zh-TW": "遊戲畫風相機（開發中）"
       },
       "icon": null,
       "stores": {},
-      "privacy": null
+      "privacy": "privacy/lensmod/"
     }
   ]
 }

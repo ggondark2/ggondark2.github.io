@@ -1,15 +1,15 @@
 {
   "version": 1,
   "_설명": "Atelier Paint 소개 구역 설정. released: 출시 전 false, 출시하면 true 로 바꾸면 배지가 링크로 켜지고 상태 문구가 바뀐다. playUrl: Google Play 앱 주소(released true 일 때 필수). videoId: 언어별 유튜브 영상 ID(빈 문자열이면 그 언어는 영상만 표시하지 않음). shortsId: 세로 Shorts 영상 ID(참고용, 화면 미사용). channelUrl: 유튜브 채널. features: 아이콘 칩 순서(문구는 data/i18n 의 atelier.f.<id>).",
-  "released": false,
+  "released": true,
   "playUrl": "https://play.google.com/store/apps/details?id=com.ggondark.atelierpaint",
   "videoId": {
     "ko": "LPgOwNeDR4Q",
-    "en": "LPgOwNeDR4Q",
-    "ja": "LPgOwNeDR4Q",
-    "zh-TW": "LPgOwNeDR4Q"
+    "en": "3DfmjsL8E5I",
+    "ja": "3DfmjsL8E5I",
+    "zh-TW": "3DfmjsL8E5I"
   },
-  "shortsId": "Ggair7sHTzI",
+  "shortsId": "b6KQGgFhzaw",
   "channelUrl": "https://www.youtube.com/@ggondark",
   "features": [
     {
