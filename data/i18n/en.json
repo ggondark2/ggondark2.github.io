@@ -65,5 +65,6 @@
   "lensmod.f.face": "On-device face retouch",
   "lensmod.f.volume": "Volume-key shutter",
   "lensmod.f.premium": "Some styles free, one-time Premium",
-  "nav.privacyLensmod": "Lensmod Privacy"
+  "nav.appAtelier": "Atelier Paint",
+  "nav.appLensmod": "Lensmod"
 }

@@ -1,3 +1,18 @@
+// 상단 메뉴: 개인정보처리방침 하위 메뉴 (호버·클릭·키보드·터치)
+(() => {
+  const group = document.getElementById('nav-privacy');
+  if (!group) return;
+  const btn = group.querySelector('.nav-trigger');
+  let byHover = false;
+  const set = open => { group.classList.toggle('open', open); btn.setAttribute('aria-expanded', open ? 'true' : 'false'); if (!open) byHover = false; };
+  btn.addEventListener('click', () => { if (byHover) { byHover = false; return; } set(!group.classList.contains('open')); });
+  group.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') { if (!group.classList.contains('open')) byHover = true; set(true); } });
+  group.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse' && !group.contains(document.activeElement)) set(false); });
+  addEventListener('pointerdown', e => { if (!group.contains(e.target)) set(false); });
+  group.addEventListener('keydown', e => { if (e.key === 'Escape' && group.classList.contains('open')) { set(false); btn.focus(); } });
+  group.addEventListener('focusout', e => { if (!group.contains(e.relatedTarget)) set(false); });
+})();
+
 // 시작 순서: 사전 → 작품 데이터 → 각 장면
 (async () => {
   gsap.registerPlugin(ScrollTrigger);

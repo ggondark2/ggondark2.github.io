@@ -42,6 +42,17 @@ html[lang="ja"] body,html[lang="zh-TW"] body{word-break:normal;line-break:strict
 .nav > a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--amber);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease-out)}
 .nav > a:hover,.nav > a:focus-visible{color:var(--text)}
 .nav > a:hover::after{transform:scaleX(1)}
+.nav-group{position:relative}
+.nav-trigger{display:inline-flex;align-items:center;gap:6px;font:inherit;color:var(--text-dim);padding:6px 0;white-space:nowrap;cursor:pointer}
+.nav-trigger:hover,.nav-trigger:focus-visible,.nav-trigger[aria-expanded="true"]{color:var(--text)}
+.nav-trigger .caret{width:10px;height:10px;transition:transform .25s var(--ease-out)}
+.nav-trigger[aria-expanded="true"] .caret{transform:rotate(180deg)}
+.nav-sub{position:absolute;right:0;top:100%;min-width:100%;margin-top:8px;padding:6px;list-style:none;background:rgba(32,22,14,.97);border:1.5px solid rgba(246,239,228,.2);border-radius:10px;box-shadow:0 14px 30px rgba(0,0,0,.45);opacity:0;visibility:hidden;transform:translateY(-4px);transition:opacity .2s,transform .2s,visibility 0s .2s}
+.nav-sub::before{content:"";position:absolute;left:0;right:0;top:-10px;height:10px}
+.nav-group.open .nav-sub{opacity:1;visibility:visible;transform:none;transition:opacity .2s,transform .2s}
+.nav-sub a{display:block;padding:10px 14px;border-radius:6px;color:var(--text-dim);white-space:nowrap}
+.nav-sub a:hover,.nav-sub a:focus-visible{background:rgba(255,179,71,.14);color:var(--text)}
+.foot-privacy a{text-decoration:underline;text-underline-offset:3px}
 .lang{display:inline-flex;border:1.5px solid rgba(246,239,228,.3);border-radius:999px;overflow:hidden}
 .lang button{font:800 12px/1 var(--f-body);letter-spacing:.04em;padding:7px 10px;color:var(--text-dim)}
 .lang button[aria-pressed="true"]{background:var(--amber);color:var(--amber-ink)}
@@ -209,7 +220,7 @@ html[lang="ja"] body,html[lang="zh-TW"] body{word-break:normal;line-break:strict
   html[lang="ja"] .sec-title{font-size:clamp(44px,13vw,56px)}
 }
 @media (max-width:860px){
-  .nav > a:not([href="#contact"]){display:none}
+  .nav > a:not([href="#contact"]),.nav-group{display:none}
   .hero-copy{max-width:none;right:var(--gut);bottom:var(--gut)}
   .hero-stamp{right:-.4em;bottom:1.3em}
   .tray{right:-40vw;top:36%;width:160vw}
