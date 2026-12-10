@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "_설명": "Lensmod 소개 구역 설정(구조는 atelier.json 과 같음). released true 면 배지가 링크로 켜진다. playUrl: Google Play 앱 주소. videoId: 언어별 유튜브 영상 ID. features: 아이콘 칩 순서(문구는 data/i18n 의 lensmod.f.<id>).",
+  "released": true,
+  "playUrl": "https://play.google.com/store/apps/details?id=com.ggondark.lensmod",
+  "videoId": {
+    "ko": "yhdWt_ofaas",
+    "en": "xj33TuXciPI",
+    "ja": "VbIK8Ict3rs",
+    "zh-TW": "8uMZMXY1mpo"
+  },
+  "channelUrl": "https://www.youtube.com/@ggondark",
+  "features": [
+    {
+      "id": "styles",
+      "icon": "i-styles"
+    },
+    {
+      "id": "media",
+      "icon": "i-camera"
+    },
+    {
+      "id": "motion",
+      "icon": "i-motion"
+    },
+    {
+      "id": "face",
+      "icon": "i-face"
+    },
+    {
+      "id": "volume",
+      "icon": "i-volume"
+    },
+    {
+      "id": "premium",
+      "icon": "i-tag"
+    }
+  ]
+}

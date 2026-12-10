@@ -7,10 +7,13 @@
   Works.render();
   await Atelier.load();
   Atelier.render();
+  await Lensmod.load();
+  Lensmod.render();
   Hero.init(works);
   Hatch.init();
   Works.reveal();
   Atelier.reveal();
+  Lensmod.reveal();
 
   // 상단 막대: 첫 화면을 벗어나면 배경을 깐다
   const top = document.querySelector('.site-top');

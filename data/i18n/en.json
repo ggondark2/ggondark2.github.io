@@ -52,5 +52,18 @@
   "atelier.f.comic": "Webtoon",
   "atelier.f.perspective": "Perspective",
   "atelier.f.curves": "Color curves",
-  "atelier.f.once": "Pay once"
+  "atelier.f.once": "Pay once",
+  "lensmod.title": "Lensmod",
+  "lensmod.tag": "Game-art style camera",
+  "lensmod.released": "Out now",
+  "lensmod.badgeAlt": "Get it on Google Play",
+  "lensmod.video": "Lensmod trailer",
+  "lensmod.channel": "YouTube",
+  "lensmod.f.styles": "Dozens of game-art styles",
+  "lensmod.f.media": "Photos and videos",
+  "lensmod.f.motion": "Pause or speed up animated styles",
+  "lensmod.f.face": "On-device face retouch",
+  "lensmod.f.volume": "Volume-key shutter",
+  "lensmod.f.premium": "Some styles free, one-time Premium",
+  "nav.privacyLensmod": "Lensmod Privacy"
 }

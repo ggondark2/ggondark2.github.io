@@ -52,5 +52,18 @@
   "atelier.f.comic": "縦読みマンガ",
   "atelier.f.perspective": "パース定規",
   "atelier.f.curves": "色調補正",
-  "atelier.f.once": "買い切り"
+  "atelier.f.once": "買い切り",
+  "lensmod.title": "Lensmod",
+  "lensmod.tag": "ゲーム風アートカメラ",
+  "lensmod.released": "公開中",
+  "lensmod.badgeAlt": "Google Play で手に入れよう",
+  "lensmod.video": "Lensmod 紹介動画",
+  "lensmod.channel": "YouTube",
+  "lensmod.f.styles": "ゲーム風スタイル数十種",
+  "lensmod.f.media": "写真も動画も",
+  "lensmod.f.motion": "動くスタイルは停止・倍速",
+  "lensmod.f.face": "端末内で顔補正",
+  "lensmod.f.volume": "音量キーでシャッター",
+  "lensmod.f.premium": "一部無料＋プレミアム買い切り",
+  "nav.privacyLensmod": "Lensmod プライバシー"
 }

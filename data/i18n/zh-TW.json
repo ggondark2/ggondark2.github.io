@@ -52,5 +52,18 @@
   "atelier.f.comic": "條漫",
   "atelier.f.perspective": "透視尺",
   "atelier.f.curves": "色彩調整",
-  "atelier.f.once": "一次買斷"
+  "atelier.f.once": "一次買斷",
+  "lensmod.title": "Lensmod",
+  "lensmod.tag": "遊戲畫風相機",
+  "lensmod.released": "已上架",
+  "lensmod.badgeAlt": "在 Google Play 立即下載",
+  "lensmod.video": "Lensmod 介紹影片",
+  "lensmod.channel": "YouTube",
+  "lensmod.f.styles": "數十種遊戲畫風",
+  "lensmod.f.media": "照片與影片",
+  "lensmod.f.motion": "動態畫風可暫停、加速",
+  "lensmod.f.face": "裝置內臉部修飾",
+  "lensmod.f.volume": "音量鍵快門",
+  "lensmod.f.premium": "部分免費＋Premium 一次買斷",
+  "nav.privacyLensmod": "Lensmod 隱私權"
 }

@@ -52,5 +52,18 @@
   "atelier.f.comic": "웹툰",
   "atelier.f.perspective": "원근",
   "atelier.f.curves": "색 보정",
-  "atelier.f.once": "구독 없음"
+  "atelier.f.once": "구독 없음",
+  "lensmod.title": "Lensmod",
+  "lensmod.tag": "게임 화풍 카메라",
+  "lensmod.released": "출시",
+  "lensmod.badgeAlt": "Google Play에서 다운로드",
+  "lensmod.video": "Lensmod 소개 영상",
+  "lensmod.channel": "YouTube",
+  "lensmod.f.styles": "게임 화풍 수십 가지",
+  "lensmod.f.media": "사진과 영상",
+  "lensmod.f.motion": "움직이는 화풍 일시정지·배속",
+  "lensmod.f.face": "얼굴 보정 기기 안 처리",
+  "lensmod.f.volume": "볼륨 키 셔터",
+  "lensmod.f.premium": "일부 무료 + 프리미엄 1회 구매",
+  "nav.privacyLensmod": "Lensmod 개인정보처리방침"
 }

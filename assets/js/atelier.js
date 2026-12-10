@@ -48,9 +48,9 @@ window.Atelier = (() => {
     const trig = { trigger: '#atelier', start: 'top 70%' };
     gsap.from('.atelier-icon', { y: 40, rotate: -6, opacity: 0, duration: 1, ease: 'expo.out', scrollTrigger: trig });
     gsap.from('.atelier-title, .atelier-tag', { yPercent: 50, opacity: 0, duration: 1, stagger: .08, ease: 'expo.out', delay: .1, scrollTrigger: trig });
-    gsap.from('.feat', { y: 24, opacity: 0, duration: .8, stagger: .07, ease: 'expo.out', delay: .3, scrollTrigger: trig });
-    gsap.from('.play', { y: 20, opacity: 0, duration: .8, ease: 'expo.out', delay: .7, scrollTrigger: trig });
-    gsap.from('.video', { clipPath: 'inset(0 100% 0 0)', duration: 1.2, ease: 'expo.out', delay: .2, scrollTrigger: trig });
+    gsap.from('#atelier .feat', { y: 24, opacity: 0, duration: .8, stagger: .07, ease: 'expo.out', delay: .3, scrollTrigger: trig });
+    gsap.from('#atelier .play', { y: 20, opacity: 0, duration: .8, ease: 'expo.out', delay: .7, scrollTrigger: trig });
+    gsap.from('#atelier .video', { clipPath: 'inset(0 100% 0 0)', duration: 1.2, ease: 'expo.out', delay: .2, scrollTrigger: trig });
   }
 
   document.addEventListener('langchange', () => { if (cfg) render(); });

@@ -265,3 +265,12 @@ a.play-badge:hover{transform:translateY(-2px)}
   .play-badge img{height:48px}
   html[lang="ja"] .feat,html[lang="zh-TW"] .feat{font-size:12px}
 }
+
+/* Lensmod 소개: Atelier 구역과 같은 틀, 영상이 왼쪽 */
+.lensmod{background:var(--room-2);grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+.lensmod .atelier-media{order:-1}
+.lensmod.no-video{grid-template-columns:minmax(0,1fr)}
+@media (max-width:860px){
+  .lensmod{grid-template-columns:minmax(0,1fr)}
+  .lensmod .atelier-media{order:0}
+}
