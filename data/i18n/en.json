@@ -66,5 +66,10 @@
   "lensmod.f.volume": "Volume-key shutter",
   "lensmod.f.premium": "Some styles free, one-time Premium",
   "nav.appAtelier": "Atelier Paint",
-  "nav.appLensmod": "Lensmod"
+  "nav.appLensmod": "Lensmod",
+  "meta.termsTitle": "Terms of Service | ggondark studio",
+  "nav.policies": "Terms & Policies",
+  "nav.privacyAtelier": "Privacy · Atelier Paint",
+  "nav.privacyLensmod": "Privacy · Lensmod",
+  "nav.terms": "Terms of Service"
 }

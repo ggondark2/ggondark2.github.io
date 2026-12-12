@@ -8,6 +8,7 @@ https://ggondark2.github.io/
 
 - Google Play Console 개발자 웹사이트: `https://ggondark2.github.io/`
 - 개인정보처리방침 URL: `https://ggondark2.github.io/privacy/`
+- 서비스 약관 URL: `https://ggondark2.github.io/terms/` (한·영·일·중 한 페이지, 언어는 토글)
 - AdMob `app-ads.txt` 는 개발자 웹사이트 **도메인 루트**에 있어야 크롤링된다. 그래서 프로젝트 사이트(`/ggondark-studio/`)가 아니라 사용자 사이트 레포 이름(`ggondark2.github.io`)을 쓴다.
 
 ## 자주 하는 일

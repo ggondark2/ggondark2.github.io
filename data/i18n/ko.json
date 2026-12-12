@@ -66,5 +66,10 @@
   "lensmod.f.volume": "볼륨 키 셔터",
   "lensmod.f.premium": "일부 무료 + 프리미엄 1회 구매",
   "nav.appAtelier": "Atelier Paint",
-  "nav.appLensmod": "Lensmod"
+  "nav.appLensmod": "Lensmod",
+  "meta.termsTitle": "서비스 약관 | 꼰닭 스튜디오",
+  "nav.policies": "약관·정책",
+  "nav.privacyAtelier": "개인정보처리방침 · Atelier Paint",
+  "nav.privacyLensmod": "개인정보처리방침 · Lensmod",
+  "nav.terms": "서비스 약관"
 }

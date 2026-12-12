@@ -66,5 +66,10 @@
   "lensmod.f.volume": "音量キーでシャッター",
   "lensmod.f.premium": "一部無料＋プレミアム買い切り",
   "nav.appAtelier": "Atelier Paint",
-  "nav.appLensmod": "Lensmod"
+  "nav.appLensmod": "Lensmod",
+  "meta.termsTitle": "利用規約 | ggondark studio",
+  "nav.policies": "規約・ポリシー",
+  "nav.privacyAtelier": "プライバシー · Atelier Paint",
+  "nav.privacyLensmod": "プライバシー · Lensmod",
+  "nav.terms": "利用規約"
 }

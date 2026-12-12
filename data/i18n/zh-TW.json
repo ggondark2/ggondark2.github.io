@@ -66,5 +66,10 @@
   "lensmod.f.volume": "音量鍵快門",
   "lensmod.f.premium": "部分免費＋Premium 一次買斷",
   "nav.appAtelier": "Atelier Paint",
-  "nav.appLensmod": "Lensmod"
+  "nav.appLensmod": "Lensmod",
+  "meta.termsTitle": "服務條款 | ggondark studio",
+  "nav.policies": "條款與政策",
+  "nav.privacyAtelier": "隱私權 · Atelier Paint",
+  "nav.privacyLensmod": "隱私權 · Lensmod",
+  "nav.terms": "服務條款"
 }
